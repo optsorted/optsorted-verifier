@@ -1,0 +1,208 @@
+{
+  "v": 1,
+  "type": "ledger_export",
+  "tenantId": "0199c0de-0000-7000-8000-00000000000a",
+  "generatedAt": "2026-11-03T09:00:00.000Z",
+  "scope": {
+    "from": "2026-11-01",
+    "to": "2026-11-03"
+  },
+  "keys": [
+    {
+      "keyId": "0199c0de-0000-7000-8000-0000000000f1",
+      "spkiPem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEWGmVtpCiTdQS+IgMkfkx2i76xeGj\n0HZZDhIYRJ0K6rYRSofoal4H8S1KrdH3CJq7RN6hLXJZl1OBbd22/XfbAA==\n-----END PUBLIC KEY-----\n",
+      "retiredAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "keyId": "0199c0de-0000-7000-8000-0000000000f2",
+      "spkiPem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEsDK2tFyYAKjmIA37F5J2xxYOuud0\n4KjNB7ZbHjuzX9jkW6cyAR1OpuiTXDb6YvHn/OHEcWfKl3tnWH9QyONl9A==\n-----END PUBLIC KEY-----\n",
+      "retiredAt": null
+    }
+  ],
+  "checkpoints": [
+    {
+      "v": 1,
+      "type": "ledger_checkpoint",
+      "tenant_id": "0199c0de-0000-7000-8000-00000000000a",
+      "day": "2026-11-01",
+      "first_seq": 1,
+      "last_seq": 3,
+      "merkle_root": "69f4a288af3658eb682e504fc4f564618f88bdbe90ded12b893a0bd645e74b3f",
+      "last_hash": "cb7497f568deb1950407e5507f0f8496a7255d9bc66ffb33d6143800c8d9701b",
+      "audit_seq": 41,
+      "audit_hash": "326f9e314292497619f3109df5f638dc3ba203c9c130ec1e01e184f6dfd59e15",
+      "key_id": "0199c0de-0000-7000-8000-0000000000f1",
+      "signature": "8849afd02d7ebd732fe6d28b9e0d53224a7c2f5b433518d0809248ad2e1d2f35f3d733ac1bb15310465a93780d4ff5c6c4d22117f3137dc5790e21dcd4c04afc"
+    },
+    {
+      "v": 1,
+      "type": "ledger_checkpoint",
+      "tenant_id": "0199c0de-0000-7000-8000-00000000000a",
+      "day": "2026-11-02",
+      "first_seq": 4,
+      "last_seq": 6,
+      "merkle_root": "201ef700e0b83274ac3703b6820848df8292937d50f5a5af10e2942d68a09f3a",
+      "last_hash": "94e2c12294a671b364f5dea97edd6c87c58009a91bf746f9f6e4d18b8f968338",
+      "audit_seq": 57,
+      "audit_hash": "bd8a1ca980362832ff461f9200c2e8ca3c1417b29ae807f6e47d6e0fc3a3da23",
+      "key_id": "0199c0de-0000-7000-8000-0000000000f2",
+      "signature": "1016f5090ee0fe876f9334fb8b2bf1cd091639e8a1a01e65cc22e04868097fae9f046abd4e50649a4270c197ec348a3f750ae4699c93780d215201e2ec12aed3"
+    }
+  ],
+  "records": [
+    {
+      "id": "0199c0de-0000-7000-8000-000000000101",
+      "tenant_id": "0199c0de-0000-7000-8000-00000000000a",
+      "seq": 1,
+      "occurred_at": "2026-11-01T10:15:00.000Z",
+      "recorded_at": "2026-11-01T10:15:00.120Z",
+      "principal_ref": "8b71b55afd46f1f848757fec608dbb812b36a448e05e7a1060d22b4966700ae4",
+      "event": "given",
+      "purpose_ids": [
+        "0199c0de-0000-7000-8000-0000000000b1",
+        "0199c0de-0000-7000-8000-0000000000b2"
+      ],
+      "notice_version_id": "0199c0de-0000-7000-8000-0000000000aa",
+      "language": "en",
+      "channel": "web",
+      "context": {
+        "requestId": "req-1001"
+      },
+      "expires_at": "2027-11-01T10:15:00.000Z",
+      "prev_hash": "56d78caa0fac022cf6bfa98f5bc27059ebbf1ac8814c3134d30cb708b7afff31",
+      "key_id": "0199c0de-0000-7000-8000-0000000000f1",
+      "hash": "c83ef8678155dae537daf4e43a80cdd531c8c488a4ceec6313bf53b5ae238453",
+      "signature": "d4dbadc10dca0f4d14ffc8dd853a90705f4a1cf49e54519746436b8a4daa9fcc38e195565ff598566217ce41e02730557061fef324af5f4d26f0667d1dc77e00"
+    },
+    {
+      "id": "0199c0de-0000-7000-8000-000000000102",
+      "tenant_id": "0199c0de-0000-7000-8000-00000000000a",
+      "seq": 2,
+      "occurred_at": "2026-11-01T11:02:30.250Z",
+      "recorded_at": "2026-11-01T11:02:30.370Z",
+      "principal_ref": "0112fa6fc46b0ecac1ca4332e1f1927eacd26c12d1624e7b511998702bfc5d3b",
+      "event": "given",
+      "purpose_ids": [
+        "0199c0de-0000-7000-8000-0000000000b1"
+      ],
+      "notice_version_id": "0199c0de-0000-7000-8000-0000000000aa",
+      "language": "en",
+      "channel": "web",
+      "context": {},
+      "expires_at": "2027-11-01T11:02:30.250Z",
+      "prev_hash": "c83ef8678155dae537daf4e43a80cdd531c8c488a4ceec6313bf53b5ae238453",
+      "key_id": "0199c0de-0000-7000-8000-0000000000f1",
+      "hash": "db3ced5b5fe3ea1ca6454325a184b387246adcb717366c148c1b03751225e7f6",
+      "signature": "487b6f7400304f004fdcaccb86f89c12a3b2e4d11d859abfda84c13e488750e1af3b9af41dbe920baf50ad2b4cf0754469f5e2934205bf9063835c545cdbfc20"
+    },
+    {
+      "id": "0199c0de-0000-7000-8000-000000000103",
+      "tenant_id": "0199c0de-0000-7000-8000-00000000000a",
+      "seq": 3,
+      "occurred_at": "2026-11-01T16:40:12.004Z",
+      "recorded_at": "2026-11-01T16:40:12.124Z",
+      "principal_ref": "8b71b55afd46f1f848757fec608dbb812b36a448e05e7a1060d22b4966700ae4",
+      "event": "withdrawn",
+      "purpose_ids": [
+        "0199c0de-0000-7000-8000-0000000000b2"
+      ],
+      "notice_version_id": "0199c0de-0000-7000-8000-0000000000aa",
+      "language": "en",
+      "channel": "web",
+      "context": {
+        "requestId": "req-1002"
+      },
+      "expires_at": null,
+      "prev_hash": "db3ced5b5fe3ea1ca6454325a184b387246adcb717366c148c1b03751225e7f6",
+      "key_id": "0199c0de-0000-7000-8000-0000000000f1",
+      "hash": "cb7497f568deb1950407e5507f0f8496a7255d9bc66ffb33d6143800c8d9701b",
+      "signature": "facd7d0ffa70e756d7a038fea5ab9593f488bf8da6f06e2443cbb63b8fc9e9b42a7cd22785aa0ccd3bbb60fff9a4093173a29f9117c776ebe6570c4f77d1fafe"
+    },
+    {
+      "id": "0199c0de-0000-7000-8000-000000000104",
+      "tenant_id": "0199c0de-0000-7000-8000-00000000000a",
+      "seq": 4,
+      "occurred_at": "2026-11-02T08:05:00.000Z",
+      "recorded_at": "2026-11-02T08:05:00.120Z",
+      "principal_ref": "517eebd271980b9acfa8a8b71da5966bb52578532ab3f939149b00e294346841",
+      "event": "denied",
+      "purpose_ids": [
+        "0199c0de-0000-7000-8000-0000000000b2"
+      ],
+      "notice_version_id": "0199c0de-0000-7000-8000-0000000000aa",
+      "language": "en",
+      "channel": "web",
+      "context": {},
+      "expires_at": null,
+      "prev_hash": "cb7497f568deb1950407e5507f0f8496a7255d9bc66ffb33d6143800c8d9701b",
+      "key_id": "0199c0de-0000-7000-8000-0000000000f2",
+      "hash": "c336b77a5b6cbad5a20185410b5ccccce10bfc6a4314131f894c87e4c8c0245a",
+      "signature": "839c855779079a8ce3a11b915414ab8bc34ea3b7e6adab304912e44f4c0a32843aef3d97be3b65bd8201ac6a9ce2590e60456a9d163e8c57b0c4efc56e9bd866"
+    },
+    {
+      "id": "0199c0de-0000-7000-8000-000000000105",
+      "tenant_id": "0199c0de-0000-7000-8000-00000000000a",
+      "seq": 5,
+      "occurred_at": "2026-11-02T12:30:45.500Z",
+      "recorded_at": "2026-11-02T12:30:45.620Z",
+      "principal_ref": "0112fa6fc46b0ecac1ca4332e1f1927eacd26c12d1624e7b511998702bfc5d3b",
+      "event": "renewed",
+      "purpose_ids": [
+        "0199c0de-0000-7000-8000-0000000000b1"
+      ],
+      "notice_version_id": "0199c0de-0000-7000-8000-0000000000aa",
+      "language": "en",
+      "channel": "email",
+      "context": {
+        "campaignId": "0199c0de-0000-7000-8000-0000000000c1"
+      },
+      "expires_at": "2027-11-02T12:30:45.500Z",
+      "prev_hash": "c336b77a5b6cbad5a20185410b5ccccce10bfc6a4314131f894c87e4c8c0245a",
+      "key_id": "0199c0de-0000-7000-8000-0000000000f2",
+      "hash": "a648e7c0d49d4ec26c6c36b0135e1382f13479a0a91ad15133a2220943974457",
+      "signature": "716fc28b7b9f8c494edc80d23599f94d3be39dd9ac84741fc7bc3109c8f705ac4f1fa0f26f547697aab195245a514d01c8c6bbd9ad1fb58ee368fcb0802977b2"
+    },
+    {
+      "id": "0199c0de-0000-7000-8000-000000000106",
+      "tenant_id": "0199c0de-0000-7000-8000-00000000000a",
+      "seq": 6,
+      "occurred_at": "2026-11-02T19:59:59.999Z",
+      "recorded_at": "2026-11-02T20:00:00.119Z",
+      "principal_ref": "517eebd271980b9acfa8a8b71da5966bb52578532ab3f939149b00e294346841",
+      "event": "given",
+      "purpose_ids": [
+        "0199c0de-0000-7000-8000-0000000000b1"
+      ],
+      "notice_version_id": "0199c0de-0000-7000-8000-0000000000aa",
+      "language": "en",
+      "channel": "web",
+      "context": {},
+      "expires_at": "2027-11-02T19:59:59.999Z",
+      "prev_hash": "a648e7c0d49d4ec26c6c36b0135e1382f13479a0a91ad15133a2220943974457",
+      "key_id": "0199c0de-0000-7000-8000-0000000000f2",
+      "hash": "94e2c12294a671b364f5dea97edd6c87c58009a91bf746f9f6e4d18b8f968338",
+      "signature": "95ddc8c2920e19dc67cf765675be66e28253548c90590af9ce305f52d79078ade43d0aacbb7a2a09fd1412fcf035ca6dd913e0d39184dbe686bf50c886708494"
+    },
+    {
+      "id": "0199c0de-0000-7000-8000-000000000107",
+      "tenant_id": "0199c0de-0000-7000-8000-00000000000a",
+      "seq": 7,
+      "occurred_at": "2026-11-03T07:00:00.000Z",
+      "recorded_at": "2026-11-03T07:00:00.120Z",
+      "principal_ref": "8b71b55afd46f1f848757fec608dbb812b36a448e05e7a1060d22b4966700ae4",
+      "event": "given",
+      "purpose_ids": [
+        "0199c0de-0000-7000-8000-0000000000b2"
+      ],
+      "notice_version_id": "0199c0de-0000-7000-8000-0000000000aa",
+      "language": "en",
+      "channel": "web",
+      "context": {},
+      "expires_at": "2027-11-03T07:00:00.000Z",
+      "prev_hash": "94e2c12294a671b364f5dea97edd6c87c58009a91bf746f9f6e4d18b8f968338",
+      "key_id": "0199c0de-0000-7000-8000-0000000000f2",
+      "hash": "dc8e070e373d4c611bb1eb8daeb24ebce6398f598758cdb2fc20a369e880986a",
+      "signature": "599e86f54b2a6a3490b07501db6c5babce69662653b96eea811e54caef9b33ac3cd2b91a729a8d7a67a77db66ddeab4b77b1cf7a520e58f571a2aff732bfb6ce"
+    }
+  ]
+}

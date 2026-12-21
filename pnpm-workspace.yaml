@@ -1,0 +1,3 @@
+# Supply-chain defences: new releases wait 7 days; no dependency install scripts run.
+minimumReleaseAge: 10080
+onlyBuiltDependencies: []

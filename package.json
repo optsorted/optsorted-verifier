@@ -1,0 +1,64 @@
+{
+  "name": "@optsorted/verifier",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Checks an OptSorted consent-ledger export or evidence bundle offline: record hashes, ES256 signatures, chain links, checkpoint signatures and Merkle roots; a bundle's signed manifest and file hashes. Node 24 standard library only.",
+  "keywords": [
+    "ledger",
+    "verifier",
+    "consent",
+    "evidence",
+    "es256",
+    "jcs",
+    "merkle"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/optsorted/optsorted-verifier.git"
+  },
+  "homepage": "https://github.com/optsorted/optsorted-verifier#readme",
+  "bugs": "https://github.com/optsorted/optsorted-verifier/issues",
+  "bin": {
+    "verify-ledger": "./dist/cli.js",
+    "verify-bundle": "./dist/bundle-cli.js"
+  },
+  "main": "./dist/verify.js",
+  "types": "./dist/verify.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/verify.d.ts",
+      "default": "./dist/verify.js"
+    },
+    "./bundle": {
+      "types": "./dist/bundle.d.ts",
+      "default": "./dist/bundle.js"
+    }
+  },
+  "files": [
+    "dist/*.js",
+    "dist/*.d.ts",
+    "README.md",
+    "SPEC.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsc -p tsconfig.build.json && vitest run",
+    "prepublishOnly": "node -e \"if(require('node:fs').readFileSync('LICENSE','utf8').includes('founder to supply'))throw new Error('LICENSE: legal name missing')\" && npm run build && vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@10.34.5"
+}

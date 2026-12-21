@@ -1,0 +1,20 @@
+{
+  "keys": [
+    {
+      "keyId": "0199c0de-0000-7000-8000-0000000000f1",
+      "algorithm": "ES256",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEWGmVtpCiTdQS+IgMkfkx2i76xeGj\n0HZZDhIYRJ0K6rYRSofoal4H8S1KrdH3CJq7RN6hLXJZl1OBbd22/XfbAA==\n-----END PUBLIC KEY-----\n",
+      "status": "retired",
+      "activatedAt": "2026-11-01T09:00:00.000Z",
+      "retiredAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "keyId": "0199c0de-0000-7000-8000-0000000000f2",
+      "algorithm": "ES256",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEsDK2tFyYAKjmIA37F5J2xxYOuud0\n4KjNB7ZbHjuzX9jkW6cyAR1OpuiTXDb6YvHn/OHEcWfKl3tnWH9QyONl9A==\n-----END PUBLIC KEY-----\n",
+      "status": "active",
+      "activatedAt": "2026-11-02T00:00:00.000Z",
+      "retiredAt": null
+    }
+  ]
+}
