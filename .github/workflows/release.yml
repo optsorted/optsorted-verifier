@@ -1,18 +1,21 @@
-# Publishes @optsorted/verifier to npm on a `v<version>` tag. `check` tests with no secrets;
-# `publish` waits for approval on the `npm-publish` environment, then publishes with provenance.
-# NPM_TOKEN (a secret of that environment) is needed for the first release only: once the package
-# exists, set this workflow as its trusted publisher on npmjs.com and delete the token.
+# Publishes @optsorted/verifier to npm when a GitHub release is published, through npm trusted
+# publishing: npm checks the publish job's OIDC token against the package's trusted publisher (this
+# repository, release.yml, the npm-publish environment), so no npm token is stored here and each
+# version gets provenance. The release tag must be v<version in package.json>, on main.
+#
+# Two jobs, so that installs, tests and the build never run with the right to publish: build tests
+# and packs; publish waits for approval, then only uploads that tarball.
 name: release
 
 on:
-  push:
-    tags: ['v*']
+  release:
+    types: [published]
 
 permissions:
   contents: read
 
 jobs:
-  check:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -29,24 +32,25 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm typecheck
       - run: pnpm test
+      - run: pnpm build
+      - run: npm pack
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: package
+          path: '*.tgz'
+          if-no-files-found: error
 
   publish:
-    needs: check
+    needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 10
     environment: npm-publish
     permissions:
       contents: read
-      id-token: write # npm provenance and trusted publishing
+      id-token: write # npm trusted publishing and provenance
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with: { persist-credentials: false }
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with: { node-version: '24', registry-url: 'https://registry.npmjs.org' }
-      - run: corepack enable
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm build
-      - name: Publish (already built and tested, so no scripts run beside the token)
-        run: npm publish --provenance --access public --ignore-scripts
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: package }
+      - run: npm publish ./*.tgz --access public # a tarball: no lifecycle scripts run here
