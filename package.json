@@ -1,6 +1,6 @@
 {
   "name": "@optsorted/verifier",
-  "version": "1.1.0",
+  "version": "0.1.0",
   "type": "module",
   "description": "Checks an OptSorted consent-ledger export or evidence bundle offline: record hashes, ES256 signatures, chain links, checkpoint signatures and Merkle roots; a bundle's signed manifest and file hashes. Node 24 standard library only.",
   "keywords": [

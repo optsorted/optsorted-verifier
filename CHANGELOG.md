@@ -1,8 +1,8 @@
 # Changelog
 
-## 1.1.0
+## 0.1.0
 
-First public release.
+First public release. The API and command output may change before 1.0.0.
 
 - `verify-ledger`: checks a ledger export's record hashes, ES256 signatures, chain links and
   daily checkpoints (signature, Merkle root, chain head).
