@@ -1,11 +1,11 @@
 # Publishes @optsorted/verifier to npm when a GitHub release is published, through npm trusted
 # publishing: npm checks the publish job's OIDC token against the package's trusted publisher (this
-# repository, release.yml, the npm-publish environment), so no npm token is stored here and each
+# repository, publish.yml, the npm environment), so no npm token is stored here and each
 # version gets provenance. The release tag must be v<version in package.json>, on main.
 #
 # Two jobs, so that installs, tests and the build never run with the right to publish: build tests
 # and packs; publish waits for approval, then only uploads that tarball.
-name: release
+name: publish
 
 on:
   release:
@@ -44,7 +44,7 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment: npm-publish
+    environment: npm
     permissions:
       contents: read
       id-token: write # npm trusted publishing and provenance
